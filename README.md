@@ -70,9 +70,9 @@ The **Performance & Talent Management software market** is estimated at **$8.2�
 
 ## 🌟 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the project's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the project's stargazers page.*
 
-| # | Project | ⭐ Stars | License | Language/Stack | Key Features | Best For |
+| # | Project | ⭐ GitHub_Stars | License | Language/Stack | Key Features | Best For |
 |---|---------|---------|---------|----------------|--------------|----------|
 | 1 | **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** | <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars"></a> | GPL-3.0 | Python (Frappe/ERPNext) | Appraisal cycles, goal tracking, performance management, attendance, leave, payroll, ERPNext integration | Orgs in Frappe/ERPNext ecosystem wanting performance integrated with HR & accounting |
 | 2 | **[Odoo HR](https://github.com/odoo/odoo)** | <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Stars"></a> | LGPL-3.0 | Python (Odoo framework) | Recruitment pipeline, employee directory, leaves, expenses, appraisal workflows, full ERP | Orgs already on Odoo wanting HR & appraisals in one ERP |
